@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./styles/mystyle.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Task Manager</title>
+</head>
+<body>
+    <main>
+
+        <!--Section to display tasks and get data from server-->
+<section id="list">
+    <div class="pending-task">
+<!--Tasks will be rendered her-->
+    </div>
+</section>
+
+<!--section for task input-->
+<section id="form">
+<div class="mb-3">
+    <label class="form-label">Title</label>
+    <input type="text" class="form-control" id="txtTitle">
+  </div>
+
+  <!--Description-->
+  <div class="mb-3">
+    <label  class="form-label">Description</label>
+    <textarea class="form-control" id="txtDescription" rows="3"></textarea> 
+  </div>
+
+  <!--Color-->
+<div class="mb-3">
+    <label class="form-label">Color</label>
+    <input type="color" class="form-control" id="selColor">
+  </div>
+
+  <!--Start Date-->
+  <div class="mb-3">
+    <label class="form-label">Date</label>
+    <input type="datetime-local" class="form-control" id="selDate">
+  </div>
+
+  <!--Status-->
+ <div class="mb-3">
+    <label class="form-label">Status</label>
+    <select class="form-control" id="selStatus">
+        <option>New</option>
+        <option>In progress</option>
+         <option>Finish</option>
+    </select>
+    </div>
+  
+    <!--Budget-->
+  <div class="mb-3">
+    <label class="form-label">Budget</label>
+    <input type="number" class="form-control" id="numBudget">
+  </div>
+  <button id="btnSave" class="btn btn-primary">Save</button>
+  </section>
+
+    </main>
+    
+<!--J Query  -->
+<script src="https://code.jquery.com/jquery-2.2.4.js" integrity="sha256-iT6Q9iMJYuQiMWNd9lDyBUStIq/8PuOW33aOqmvFpqI=" crossorigin="anonymous"></script>
+
+<script src="./scripts/task.js"></script>
+<script src="./scripts/index.js"></script>
+
+</body>
+</html>

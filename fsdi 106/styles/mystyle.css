@@ -1,0 +1,28 @@
+/*Layout for main container*/
+main{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/*Left side task list*/
+#list{
+    flex: 2;
+    background-color:#e0f7fa;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+/*Right side form*/
+#form{
+    flex:2;
+    background-color:#e8f5e9;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/*Style for task cards*/
+.card{
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
